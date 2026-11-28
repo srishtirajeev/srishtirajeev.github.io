@@ -14,7 +14,7 @@ My name is Srishti, but I also go by Sri. I'm a senior and a Stamps Scholar at t
 
 {{< carousel "questions" >}}
 
-I’m currently learning about interpretability, which I think has applications across several domains I’m interested in: philosophy of mind, AI safety, medical diagnosis, and bioinformatics. I’ve explored a lot over the past four years, but most of my work falls into two broad categories:
+Currently, I'm learning about interpretability, which I think has applications across several domains I'm hoping to do more work in: philosophy of mind, AI safety, medical diagnosis, and bioinformatics. I've explored a lot over the past four years, but most of my work falls into two broad categories:
 
 ## computational neuroscience and biology
 
