@@ -44,7 +44,7 @@ I also contribute to the UN's [Space and Global Health Network](https://www.unoo
 
 ## previously
 
-Many of these interests stem from surviving meningitis in an underfunded hospital in India when I was nine (fun fact: I woke up mid-anesthesia during a lumbar puncture - I’m okay now, don’t worry). Illness, even as a child, kind of forces you to think about life, suffering, and the nature of existence. I'm still figuring out my worldview, but my thinking has been influenced by effective altruism, humanism, epistemology, and Buddhist philosophy.
+Many of these interests stem from surviving meningitis in an underfunded hospital in India when I was nine (fun fact: I woke up mid-anesthesia during a lumbar puncture - I’m okay now, don’t worry). Illness, even as a child, kind of forces you to think about life, suffering, and the nature of existence. I'm still figuring out my worldview, but my thinking has been influenced by empiricism, humanism, and Buddhist philosophy.
 
 Back in high school, I worked on multi-omics and bioinformatics research on [cancer](https://ascopubs.org/doi/10.1200/JCO.2023.41.16_suppl.1037) as both a [Helios](https://www.tgen.org/intern-profiles/2023/srishti-rajeev/) and [Ivy Neurological Sciences Scholar](https://ivyfoundation.org/opportunities/ivy-neurological-science-internship-program/) at the Translational Genomics Research Institute (TGen), was a two-time [Genes in Space semifinalist](https://www.genesinspace.org/news/blog/announcing-the-2021-finalists-and-honorable-mentions/), and conducted research on developing [bioinspired aerogels](https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aesr.202500293) at ASU. Truly grateful for the people I've met and the opportunities I've had.
 
